@@ -2,7 +2,7 @@ using System;
 using Racing.Vehicles.Dynamics;
 using UnityEngine;
 
-namespace Racing.Client.Cameras.Effects
+namespace Racing.Cameras.Effects
 {
     /// <summary>
     /// Shake from collisions (trauma that decays) plus a constant rumble from speed and boost.

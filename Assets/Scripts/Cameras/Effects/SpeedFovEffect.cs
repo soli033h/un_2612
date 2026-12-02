@@ -2,7 +2,7 @@ using System;
 using Racing.Vehicles.Dynamics;
 using UnityEngine;
 
-namespace Racing.Client.Cameras.Effects
+namespace Racing.Cameras.Effects
 {
     /// <summary>
     /// Widens the FOV with speed and boost, and pulls the camera back while boosting.

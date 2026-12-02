@@ -1,6 +1,6 @@
 using Racing.Vehicles.Dynamics;
 
-namespace Racing.Client.Cameras.Effects
+namespace Racing.Cameras.Effects
 {
     /// <summary>
     /// A camera effect that contributes position, rotation and FOV offsets each frame.

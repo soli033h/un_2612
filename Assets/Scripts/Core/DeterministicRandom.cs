@@ -1,7 +1,7 @@
 namespace Racing.Core
 {
     /// <summary>
-    /// Seed-based PRNG (PCG32) that produces identical sequences on server and client.
+    /// Seed-based PRNG (PCG32) that produces identical sequences on every platform and Unity version.
     /// Never replace with System.Random or UnityEngine.Random: their sequences are not guaranteed across platforms.
     /// </summary>
     public sealed class DeterministicRandom

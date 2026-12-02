@@ -1,13 +1,12 @@
 using System;
-using Racing.Inputs;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Racing.Client.Inputs
+namespace Racing.Inputs
 {
     /// <summary>
     /// Maps the InputSystem_Actions Player map to ICarInput.
-    /// Move = throttle/brake + steer, Jump = handbrake, Sprint = boost, Interact = recover.
+    /// Move = throttle/brake + steer, Handbrake, Boost, Recover.
     /// </summary>
     public sealed class PlayerCarInput : ICarInput, IDisposable
     {
@@ -29,9 +28,9 @@ namespace Racing.Client.Inputs
 
             map = actions.FindActionMap(MapName, throwIfNotFound: true);
             move = map.FindAction("Move", throwIfNotFound: true);
-            handbrake = map.FindAction("Jump", throwIfNotFound: true);
-            boost = map.FindAction("Sprint", throwIfNotFound: true);
-            recover = map.FindAction("Interact", throwIfNotFound: true);
+            handbrake = map.FindAction("Handbrake", throwIfNotFound: true);
+            boost = map.FindAction("Boost", throwIfNotFound: true);
+            recover = map.FindAction("Recover", throwIfNotFound: true);
             map.Enable();
         }
 

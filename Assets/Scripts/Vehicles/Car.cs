@@ -5,8 +5,8 @@ using UnityEngine;
 namespace Racing.Vehicles
 {
     /// <summary>
-    /// Vehicle model. The constructor builds Stats and PaintColor from the server seed,
-    /// so every peer that knows the seed ends up with the same car.
+    /// Car model. The constructor builds Stats and PaintColor from a seed,
+    /// so the same seed always produces the same car.
     /// </summary>
     public sealed class Car
     {

@@ -1,8 +1,8 @@
-using Racing.Client.Players;
+using Racing.Players;
 using Racing.Vehicles.Dynamics;
 using UnityEngine;
 
-namespace Racing.Client.Debugging
+namespace Racing.Debugging
 {
     /// <summary>
     /// Minimal on-screen readout of the local car for testing builds.
@@ -20,7 +20,7 @@ namespace Racing.Client.Debugging
 
         void OnGUI()
         {
-            if (player == null || player.Car == null || player.Vehicle == null || !player.Vehicle.IsInitialized)
+            if (player == null || player.Car == null || player.Controller == null || !player.Controller.IsInitialized)
                 return;
 
             if (speedStyle == null)
@@ -29,7 +29,7 @@ namespace Racing.Client.Debugging
                 textStyle = new GUIStyle(GUI.skin.label) { fontSize = 16 };
             }
 
-            CarController car = player.Vehicle;
+            CarController car = player.Controller;
             GUILayout.BeginArea(new Rect(20f, 20f, 700f, 400f));
             GUILayout.Label($"{Mathf.Abs(car.Speed) * 3.6f:0} km/h", speedStyle);
             GUILayout.Label($"State: {player.Car.State}", textStyle);

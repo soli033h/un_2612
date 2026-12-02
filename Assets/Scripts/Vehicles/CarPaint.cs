@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Racing.Client.Vehicles
+namespace Racing.Vehicles
 {
     /// <summary>
     /// Applies Car.PaintColor to the paint material. Each car gets its own material instances,

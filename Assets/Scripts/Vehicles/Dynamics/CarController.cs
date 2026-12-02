@@ -7,7 +7,7 @@ namespace Racing.Vehicles.Dynamics
 {
     /// <summary>
     /// Drives the Rigidbody and wheels from ICarInput and Car.Stats. Rear-wheel drive.
-    /// Runs the same way on the server and on clients; call Initialize once before the first physics step.
+    /// Player and AI cars run the same code and differ only in their ICarInput; call Initialize once before the first physics step.
     /// </summary>
     [DisallowMultipleComponent]
     public sealed class CarController : MonoBehaviour

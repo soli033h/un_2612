@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using Racing.Client.Cameras.Effects;
+using Racing.Cameras.Effects;
 using Racing.Vehicles.Dynamics;
 using UnityEngine;
 
-namespace Racing.Client.Cameras
+namespace Racing.Cameras
 {
     /// <summary>
     /// Follows the target car and blends the active camera effects.

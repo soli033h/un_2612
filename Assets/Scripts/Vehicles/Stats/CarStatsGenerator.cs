@@ -5,7 +5,7 @@ namespace Racing.Vehicles.Stats
 {
     /// <summary>
     /// Distributes the point budget into a balanced CarStats.
-    /// The order of random calls is part of the protocol: changing it changes every car for a given seed.
+    /// The order of random calls defines the seed format: changing it changes every car for a given seed.
     /// </summary>
     public static class CarStatsGenerator
     {

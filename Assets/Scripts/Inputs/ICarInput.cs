@@ -1,7 +1,7 @@
 namespace Racing.Inputs
 {
     /// <summary>
-    /// Driving input source: local player, network or AI.
+    /// Driving input source: the local player (PlayerCarInput) or an AI driver.
     /// </summary>
     public interface ICarInput
     {

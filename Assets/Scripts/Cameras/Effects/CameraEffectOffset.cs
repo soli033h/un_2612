@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace Racing.Client.Cameras.Effects
+namespace Racing.Cameras.Effects
 {
     /// <summary>
     /// Position, rotation and FOV offset returned by an ICameraEffect. Offsets from all effects are summed.

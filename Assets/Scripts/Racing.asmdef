@@ -1,6 +1,8 @@
 {
-    "name": "Racing.Shared",
+    "name": "Racing",
     "rootNamespace": "Racing",
-    "references": [],
+    "references": [
+        "Unity.InputSystem"
+    ],
     "autoReferenced": true
 }

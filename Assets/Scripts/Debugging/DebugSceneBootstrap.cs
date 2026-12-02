@@ -1,13 +1,13 @@
-using Racing.Client.Cameras;
-using Racing.Client.Players;
+using Racing.Cameras;
+using Racing.Players;
 using Racing.Vehicles.Dynamics;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace Racing.Client.Debugging
+namespace Racing.Debugging
 {
     /// <summary>
-    /// Until the network spawner exists: if a scene has no Player, turn the first car model in it
+    /// Until a race spawner exists: if a scene has no Player, turn the first car model in it
     /// into a locally driven car and attach the main camera to it. Does nothing once a Player is placed by hand.
     /// </summary>
     static class DebugSceneBootstrap

@@ -2,7 +2,7 @@ using System;
 using Racing.Vehicles.Dynamics;
 using UnityEngine;
 
-namespace Racing.Client.Cameras.Effects
+namespace Racing.Cameras.Effects
 {
     /// <summary>
     /// Rolls the camera and shifts it sideways while drifting.

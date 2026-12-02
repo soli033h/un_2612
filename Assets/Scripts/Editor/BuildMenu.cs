@@ -7,19 +7,19 @@ namespace Racing.EditorTools
 {
     /// <summary>
     /// One-click builds. Also callable from the command line:
-    /// Unity.exe -batchmode -quit -projectPath . -executeMethod Racing.EditorTools.BuildMenu.BuildWindowsClient
+    /// Unity.exe -batchmode -quit -projectPath . -executeMethod Racing.EditorTools.BuildMenu.BuildWindows
     /// </summary>
     public static class BuildMenu
     {
-        const string WindowsClientPath = "Builds/Windows/un_2612.exe";
+        const string WindowsBuildPath = "Builds/Windows/un_2612.exe";
 
-        [MenuItem("Racing/Build Windows Client")]
-        public static void BuildWindowsClient()
+        [MenuItem("Racing/Build Windows")]
+        public static void BuildWindows()
         {
             var options = new BuildPlayerOptions
             {
                 scenes = EditorBuildSettings.scenes.Where(scene => scene.enabled).Select(scene => scene.path).ToArray(),
-                locationPathName = WindowsClientPath,
+                locationPathName = WindowsBuildPath,
                 target = BuildTarget.StandaloneWindows64,
                 options = BuildOptions.None
             };
@@ -27,15 +27,15 @@ namespace Racing.EditorTools
             BuildSummary summary = BuildPipeline.BuildPlayer(options).summary;
             if (summary.result != BuildResult.Succeeded)
             {
-                Debug.LogError($"Windows client build {summary.result} with {summary.totalErrors} error(s).");
+                Debug.LogError($"Windows build {summary.result} with {summary.totalErrors} error(s).");
                 if (Application.isBatchMode)
                     EditorApplication.Exit(1);
                 return;
             }
 
-            Debug.Log($"Windows client built to {WindowsClientPath} ({summary.totalSize / (1024 * 1024)} MB, {summary.totalTime.TotalSeconds:0}s).");
+            Debug.Log($"Windows build written to {WindowsBuildPath} ({summary.totalSize / (1024 * 1024)} MB, {summary.totalTime.TotalSeconds:0}s).");
             if (!Application.isBatchMode)
-                EditorUtility.RevealInFinder(WindowsClientPath);
+                EditorUtility.RevealInFinder(WindowsBuildPath);
         }
     }
 }
